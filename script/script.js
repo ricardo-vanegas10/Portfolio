@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function () {
             <ul>
             <li><span class="material-symbols-outlined">
                     phone_iphone
-                </span><strong>+57 300 762 5268</strong></li>
+                </span><strong>+61 449 839 402</strong></li>
             <li><span class="material-symbols-outlined">
                     mail
                 </span><strong>rick1095@hotmail.com</strong></li>
@@ -140,7 +140,7 @@ document.addEventListener('DOMContentLoaded', function () {
       asideElement.innerHTML = `<h3 class="my-4 text-center">Experiencia laboral</h3>
       <h5>Ingeniero Civil</h5>
                 <p>Hidrotecnia Ingenieria Ltda</p>
-                <p>Abril 2024 - Presente</p>
+                <p>Abril 2024 - Marzo 2025</p>
                 <ul>
                     <li>Preparar, organizar y revisar toda la documentación técnica del proyecto, incluyendo planos,
                         especificaciones y otros documentos necesarios.</li>
@@ -387,7 +387,7 @@ document.addEventListener('DOMContentLoaded', function () {
       asideElement.innerHTML = `<h3 class="my-4 text-center">Work experience</h3>
       <h5>Civil Engineer</h5>
 <p>Hidrotecnia Ingenieria Ltda</p>
-<p>April 2024 - Present</p>
+<p>April 2024 - March 2025</p>
 <ul>
 <li>Prepare, organize and review all technical documentation for the project, including plans,
 specifications and other necessary documents.</li>
