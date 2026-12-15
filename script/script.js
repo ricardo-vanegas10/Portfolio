@@ -305,6 +305,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     alternate_email
                 </span><strong>ricky109529@gmail.com</strong></li>
         </ul>
+         <h3 class="my-4 bg-dark text-white text-center skills">Skills</h3>
       <ul class="d-flex gap-2 skills">
       <li>
           <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
