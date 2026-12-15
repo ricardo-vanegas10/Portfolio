@@ -294,6 +294,17 @@ document.addEventListener('DOMContentLoaded', function () {
                     <p>Civil engineer with experience in engineering principles and standards, skills in calculations, interpretation of plans and construction supervision. In addition, I have solid knowledge as a web developer for creating dynamic websites using technologies such as HTML5, CSS, Javascript, PHP and React js. I also have experience with WordPress. I am self-taught and can learn new technologies on my own. I stand out for my leadership and problem solving.</p>
                 `;
       infoElement.innerHTML = `<h3 class="my-4 bg-dark text-white text-center contacto">Contact</h3>
+      <ul>
+            <li><span class="material-symbols-outlined">
+                    phone_iphone
+                </span><strong>+61 449 839 402</strong></li>
+            <li><span class="material-symbols-outlined">
+                    mail
+                </span><strong>rick1095@hotmail.com</strong></li>
+            <li><span class="material-symbols-outlined">
+                    alternate_email
+                </span><strong>ricky109529@gmail.com</strong></li>
+        </ul>
       <ul class="d-flex gap-2 skills">
       <li>
           <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
